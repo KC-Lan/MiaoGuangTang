@@ -1,2 +1,2 @@
 # MiaoGuangTang
-Repository for MiaoGuangTang website
+Repository for MiaoGuangTang 妙光堂 website
